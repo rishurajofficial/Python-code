@@ -1,0 +1,20 @@
+class Employe:
+    language="py"
+    salary = 120000
+
+    def getInfo(self):
+        print(f"The language is{self.language}. The salary is {self.salary}")
+    
+    @staticmethod
+    def greet():
+        print("good morning")    
+        
+
+harry = Employe()
+#harry.language = "javaScript" #this is an instance attribute...
+#print(harry.language,harry.salary)
+harry.getInfo()
+harry.greet()
+
+#this can be written as Employe.hetinfo(harry)
+
